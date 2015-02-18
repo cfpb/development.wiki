@@ -10,4 +10,5 @@
 
 ### JavaScript
 
+- Ans
 - 
