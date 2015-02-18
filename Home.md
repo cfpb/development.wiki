@@ -3,6 +3,7 @@
 ### HTML/Templates
 
 - @kimberlymunoz
+- @jimmynotjim
 
 ### CSS/LESS
 
