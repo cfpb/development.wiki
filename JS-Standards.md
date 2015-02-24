@@ -33,7 +33,7 @@ Whitespace
 
 Use whitespace next to parens to promote readability:
 
-{% highlight javascript %}
+```javascript
 setName( name );
 
 if ( age === 47 ) {
@@ -43,11 +43,11 @@ if ( age === 47 ) {
 while ( age > 0 ) {
   ...
 }
-{% endhighlight %}
+```
   
 ...with some exceptions:
 
-{% highlight javascript %}
+```javascript
 // Single argument string literal, no space
 foo("bar");
 
@@ -67,7 +67,7 @@ foo({
 if ( !("foo" in obj) ) {
   ...
 }
-{% endhighlight %}
+```
 
 Literal Notional - Don't use `new`
 -------------
@@ -75,23 +75,23 @@ When creating objects and arrays, avoid the `new` operator.
 
 Bad:
 
-{% highlight javascript %}
+```javascript
 var obj = new Object(),
     arr = new Array();
-{% endhighlight %}
+```
 
 Good:
 
-{% highlight javascript %}
+```javascript
 var obj = {},
     arr = [];
-{% endhighlight %}
+```
 
 Hoisting - Declare variables ASAP
 -------------
 Variable and function declarations in JavaScript are *hoisted,* meaning they are moved to the top of their containing scope at runtime. This code:
 
-{% highlight javascript %}
+```javascript
 function calculateCatAge(name, years) {
   var age = 0;
   for ( var i = years; i--; ) {
@@ -103,11 +103,11 @@ function calculateCatAge(name, years) {
   }
   return msg;
 }
-{% endhighlight %}
+```
 
 ...is actually interpreted like this:
 
-{% highlight javascript %}
+```javascript
 function calculateCatAge(name, years) {
   var age, i, msg; // everything is declared way up here!
   age = 0;
@@ -120,11 +120,11 @@ function calculateCatAge(name, years) {
   }
   return msg;
 }
-{% endhighlight %}
+```
 
 Thus, it's good practice to declare variables at the start of your scope with only one `var` statement and each variable on its own line:
 
-{% highlight javascript %}
+```javascript
 function calculateCatAge(name, years) {
   var age = 0,
       i,
@@ -137,23 +137,23 @@ function calculateCatAge(name, years) {
   }
   return msg;
 }
-{% endhighlight %}
+```
 
 Coping with Scope - Use `apply()` to change a function's context
 -------------
 `this` refers to the global `window` object unless the function is bound to an object.
 
-{% highlight javascript %}
+```javascript
 function getObj() {
   return this;
 }
 
 getObj(); // returns the `window` object
-{% endhighlight %}
+```
 
 Binding `getObj()` to the `awesomeObj` object:
 
-{% highlight javascript %}
+```javascript
 var awesomeObj = {
   getObj: function() {
     return this;
@@ -161,11 +161,11 @@ var awesomeObj = {
 }
 
 awesomeObj.getObj(); // returns the `awesomeObj` object
-{% endhighlight %}
+```
 
 Things get tricky when you start nesting functions:
 
-{% highlight javascript %}
+```javascript
 var teamMember = {
   name: "Stacy",
   getGreeting: function() {
@@ -181,11 +181,11 @@ var teamMember = {
 }
 
 teamMember.getGreeting(); // returns "This team member has no name!" because `this` refers to the global `window` object (which is probably not what you wanted to happen)
-{% endhighlight %}
+```
 
 To fix `buildGreeting`'s context, we can alias `this`:
 
-{% highlight javascript %}
+```javascript
 var teamMember = {
   name: "Stacy",
   getGreeting: function() {
@@ -200,7 +200,7 @@ var teamMember = {
     return buildGreeting();
   }
 }
-{% endhighlight %}
+```
 
 Buuuuuutttt, this is bad practice! In larger applications it can cause problems and confusion.
 
@@ -208,7 +208,7 @@ Rather than aliasing `this`, try to use JavaScript's native [`apply()`](https://
 
 Instead do this:
 
-{% highlight javascript %}
+```javascript
 var teamMember = {
   name: "Stacy",
   getGreeting: function() {
@@ -222,11 +222,11 @@ var teamMember = {
     return buildGreeting.apply(this); // `apply` binds the function's context to the current object
   }
 }
-{% endhighlight %}
+```
 
 Really, using ECMAScript 5's [`bind()`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Function/bind) is ideal but it's not supported < IE9.
 
-{% highlight javascript %}
+```javascript
 var teamMember = {
   name: "Stacy",
   getGreeting: function() {
@@ -240,7 +240,7 @@ var teamMember = {
     return buildGreeting();
   }
 }
-{% endhighlight %}
+```
 
 jQuery stuff
 ----------
@@ -250,7 +250,7 @@ Speaking of jQuery and function definitions, it's strongly preferred that comple
 
 Good:
 
-{% highlight javascript %}
+```javascript
 function doSomething() {
   // do a bunch of complex stuff
 }
@@ -261,37 +261,37 @@ $(function() {
     doSomething();
   });
 });
-{% endhighlight %}
+```
 
 Bad:
 
-{% highlight javascript %}
+```javascript
 $(function() {
   $( "p" ).on("click", function() {
     // do a bunch of complex stuff
   });
 });
-{% endhighlight %}
+```
 
 Whitespace
 ----------
 In general, the use of whitespace should follow longstanding English reading conventions. Such that, there will be one space after each comma and colon (and semi-colon where applicable). Braces should always appear on the same line as their preceding argument.
 
-{% highlight javascript %}
+```javascript
 for ( var i = 0, j = arr.length; i < j; i++ ) {
   // Do something
 }
-{% endhighlight %}
+```
 
 [Optimizing `For` Loops](http://www.phpied.com/extreme-javascript-optimization/)
 ----------
 The `for` loop in the previous example can be optimized by decrementing the cached value in the condition parameter and omitting the final expression.
 
-{% highlight javascript %}
+```javascript
 for ( var i = arr.length; i--; ) {
   // Do something
 }
-{% endhighlight %}
+```
 
 As soon as i is falsy (when it equals 0), the loop with terminate.
 
@@ -303,17 +303,17 @@ Never put statements on the same line as a conditional.
 
 Bad: 
 
-{% highlight javascript %}
+```javascript
 if (a < b) { doSomething(); }
-{% endhighlight %}
+```
 
 Good: 
 
-{% highlight javascript %}
+```javascript
 if (a < b) {
   doSomething();
 }
-{% endhighlight %}
+```
 
 Event listeners
 ---------------
@@ -331,7 +331,7 @@ Closures & Scope
 ----------------
 To maintain proper scope for variables, it is highly recommended that self-executing anonymous function be used as a closure. For the most part, variables defined correctly using the var syntax, within the scope of a function will not add to global scope pollution. However, from time to time, you may need to access variables via two or more functions. In such cases, multiple functions can be grouped together inside a closure.
 
-{% highlight javascript %}
+```javascript
   // Closure
   (function() {
     var first_variable = 'value 1';
@@ -345,4 +345,4 @@ To maintain proper scope for variables, it is highly recommended that self-execu
       // Do something.
     }
   })();
-{% endhighlight %}
+```
