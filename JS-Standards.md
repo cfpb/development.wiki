@@ -24,7 +24,9 @@ Comments
 - Multi-line comments should use the `/* ... */` format.
 - No end of block comments, ya jerk.
 
-`=== !== ==`
+```javascript
+=== !== ==
+```
 ----------
 Unless you absolutely [know what you're doing](http://javascriptweblog.wordpress.com/2011/02/07/truth-equality-and-javascript/), favor the strict equals operator (===) over the standard equals operator (==).
 
