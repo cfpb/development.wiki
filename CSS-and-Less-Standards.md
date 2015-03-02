@@ -14,7 +14,7 @@ Box model properties go first, in order from inside the box out.
 
 Remaining properties are in alphabetical order.
 
-` css
+```css
 .selector {
     /* Display & Box Model */
     display: inline-block;
@@ -45,4 +45,5 @@ Remaining properties are in alphabetical order.
     line-height: 1;
     list-style: none;
     text-align: right;
-}`
+}
+```
