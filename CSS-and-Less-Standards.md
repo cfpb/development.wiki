@@ -31,7 +31,7 @@ Remaining properties are in alphabetical order.
     left: 0;
     z-index: 10;
 
-  /* Other */
+    /* Other */
     background: #000 url('../img/bg.png') no-repeat center top;
     color: #fff;
     cursor: pointer;
@@ -45,6 +45,8 @@ Remaining properties are in alphabetical order.
 }
 ```
 
+_N.B.: It is not necessary to include the group headings in your actual CSS. They are just for clarity in this example._
+
 ### Naming Conventions
 Custom [BEM ("Block Element Modifier")](https://en.bem.info/method/definitions/) format:
 
@@ -55,8 +57,14 @@ Custom [BEM ("Block Element Modifier")](https://en.bem.info/method/definitions/)
 .block-name_element-name__element-modifier
 ```
 
-####Avoid creating elements of modifiers
-Appending an element name to a modifier class can result in a confusing class name like .list__space_item. Avoid this in favor of using a descendant, like this: .list__spaced .list_item.
+#### Avoid creating elements of modifiers
+Appending an element name to a modifier class can result in a confusing class name like `.list__space_item`. Avoid this in favor of using a descendant, like this: `.list__spaced .list_item`.
 
 ### Media Queries
-In most cases styles should be declared mobile first, then enhanced with min-width media queries. By doing this we create a base experience that all devices can use and one that does not require media query support.
+In most cases styles should be declared mobile first, then enhanced with `min-width` media queries. By doing this we create a base experience that all devices can use and one that does not require media query support.
+
+**Let's update this language to make it clear that `max-width` rules can be appropriate when use of `min-width` would force a lot of property overriding.**
+
+### Guidance on usage of preprocessor features
+
+Let's add some thoughts and tips about how best to leverage the power of Less (or other preprocessors) without making our code overly complex. E.g., suggested maximum number of nesting levels, when to use variables, usage of `unit`, when to use `extend`, etc.
