@@ -1,4 +1,4 @@
-## Current standards
+## Prior standards
 
 ### General Practices
 
@@ -8,7 +8,8 @@
 
 <https://[ghe-url]/pages/CFPB/dev-manual/css.html>
 
-#### Property Order
+## New standards
+### CSS Property Order
 
 Box model properties go first, in order from inside the box out, followed by positioning.
 
