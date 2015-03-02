@@ -10,7 +10,7 @@
 
 #### Property Order
 
-Box model properties go first, in order from inside the box out.
+Box model properties go first, in order from inside the box out, followed by positioning.
 
 Remaining properties are in alphabetical order.
 
