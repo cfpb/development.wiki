@@ -46,7 +46,7 @@ Remaining properties are in alphabetical order.
 ```
 
 ### Naming Conventions
-Custom [BEM ("Block Element Modifier"](https://en.bem.info/method/definitions/) format:
+Custom [BEM ("Block Element Modifier")](https://en.bem.info/method/definitions/) format:
 
 ```css
 .block-name
