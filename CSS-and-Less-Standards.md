@@ -48,3 +48,5 @@ Remaining properties are in alphabetical order.
 ### Naming Conventions
 
 
+### Media Queries
+In most cases styles should be declared mobile first, then enhanced with min-width media queries. By doing this we create a base experience that all devices can use and one that does not require media query support.
