@@ -45,4 +45,4 @@ Remaining properties are in alphabetical order.
     line-height: 1;
     list-style: none;
     text-align: right;
-}
+}`
