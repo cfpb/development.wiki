@@ -1,12 +1,8 @@
 ## Prior standards
 
-### General Practices
-
-<https://[ghe-url]/pages/CFPB/dev-manual/code-general.html>
-
-### CSS
-
-<https://[ghe-url]/pages/CFPB/dev-manual/css.html>
+* [General Practices](https://[ghe-url]/pages/CFPB/dev-manual/code-general.html)
+* [CSS](https://[ghe-url]/pages/CFPB/dev-manual/css.html)
+* [Naming Conventions from Capital Framework](http://cfpb.github.io/capital-framework/contributing/#follow-our-css-naming-conventions)
 
 ## New standards
 ### CSS Property Order
@@ -48,3 +44,7 @@ Remaining properties are in alphabetical order.
     text-align: right;
 }
 ```
+
+### Naming Conventions
+
+
