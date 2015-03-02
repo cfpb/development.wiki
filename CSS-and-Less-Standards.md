@@ -46,7 +46,17 @@ Remaining properties are in alphabetical order.
 ```
 
 ### Naming Conventions
+Custom [BEM ("Block Element Modifier"](https://en.bem.info/method/definitions/) format:
 
+```css
+.block-name
+.block-name_element-name
+.block-name__block-modifier
+.block-name_element-name__element-modifier
+```
+
+####Avoid creating elements of modifiers
+Appending an element name to a modifier class can result in a confusing class name like .list__space_item. Avoid this in favor of using a descendant, like this: .list__spaced .list_item.
 
 ### Media Queries
 In most cases styles should be declared mobile first, then enhanced with min-width media queries. By doing this we create a base experience that all devices can use and one that does not require media query support.
