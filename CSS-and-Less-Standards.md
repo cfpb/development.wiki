@@ -68,3 +68,8 @@ In most cases styles should be declared mobile first, then enhanced with `min-wi
 ### Guidance on usage of preprocessor features
 
 Let's add some thoughts and tips about how best to leverage the power of Less (or other preprocessors) without making our code overly complex. E.g., suggested maximum number of nesting levels, when to use variables, usage of `unit`, when to use `extend`, etc.
+
+#### Variables
+
+* Colors (use generic variable names like recent Flapjack update)
+* Breakpoints: standard variable names for commonly used breakpoints
