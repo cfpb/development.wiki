@@ -10,7 +10,7 @@ When writing JavaScript, try to follow [idiomatic.js](https://github.com/rwldrn/
 
 Linting - Keep your code clean
 -------------
-Lint your code using JSHint. [CFPB-tailored JSHint options](https://github.cfpb.gov/contolini/cfpb-jshint) exist.
+Lint your code using JSHint. [CFPB-tailored JSHint options](https://[]/contolini/cfpb-jshint) exist.
 
 Naming
 -------------
